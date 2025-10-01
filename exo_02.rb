@@ -1,0 +1,5 @@
+puts("Bonjour, monde!")
+printf("Et avec une voix sexy, ça donne: ")
+printf("Bonjour, monde!\n")
+printf("En faisant une recherche sur Google, ")
+printf("la difference entre Puts et Print ? \n")
